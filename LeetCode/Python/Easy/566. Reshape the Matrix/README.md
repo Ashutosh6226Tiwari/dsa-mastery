@@ -1,6 +1,6 @@
 # 📝 566. Reshape the Matrix (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/reshape-the-matrix)
+🔗 [Problem Link](https://leetcode.com/problems/reshape-the-matrix/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
@@ -8,8 +8,8 @@
 Array, Matrix, Simulation
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 49 ms
+- **Memory:** 19.7 MB
 
 ---
 
@@ -23,7 +23,7 @@ The reshaped matrix should be filled with all the elements of the original matri
 
 If the  `reshape`  operation with given parameters is possible and legal, output the new reshaped matrix; Otherwise, output the original matrix.
 
-OriginalPython3 **Example 1:**
+**Example 1:**
 
  ![image](https://assets.leetcode.com/uploads/2021/04/24/reshape1-grid.jpg) 
 
