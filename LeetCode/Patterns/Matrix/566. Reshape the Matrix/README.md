@@ -8,7 +8,7 @@
 Array, Matrix, Simulation
 
 ### 🚀 Performance
-- **Runtime:** 49 ms
+- **Runtime:** 0 ms
 - **Memory:** 19.7 MB
 
 ---
