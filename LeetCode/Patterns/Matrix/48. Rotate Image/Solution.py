@@ -8,5 +8,9 @@ class Solution:
                 matrix[i][j] ,matrix[j][i] =matrix[j][i] , matrix[i][j]
                                                    
         for i in range (r):
-            matrix[i].reverse()                    
+            matrix[i].reverse()          
+
+
+            
+                      
         
