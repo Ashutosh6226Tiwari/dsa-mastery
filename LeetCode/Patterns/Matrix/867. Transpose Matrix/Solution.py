@@ -13,22 +13,22 @@ class Solution:
         # return res
 
 # <--------------------------------------------------------------->
-        # row = len(matrix)
-        # colm = len(matrix[0])
-        # res=[[0]*row for _ in range(colm)]
+        row = len(matrix)
+        colm = len(matrix[0])
+        res=[[0]*row for _ in range(colm)]
 
-        # for r in range (row):
-        #     for c in range (colm):
-        #         res[c][r]=matrix[r][c]
+        for r in range (row):
+            for c in range (colm):
+                res[c][r]=matrix[r][c]
         
-        # return res
+        return res
 # <---------------------------------------------------------------------->
 
         # res=[[0 for _ in range (row)] for _ in range(colm)]
 
 # <------------------------------------------------------------------------->
 
-        return [list(row)for row in zip(*matrix)]
+        # return [list(row)for row in zip(*matrix)]
 
 
         
