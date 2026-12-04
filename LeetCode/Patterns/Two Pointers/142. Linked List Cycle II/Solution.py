@@ -26,15 +26,15 @@ class Solution:
 # <----------------------------------------------------------->
         # by hash set    tc = sc = O(n) 
 
-        curr = head 
-        visited=set()
-        while curr :
-            if curr in visited :
-                return curr
+        # curr = head 
+        # visited=set()
+        # while curr :
+        #     if curr in visited :
+        #         return curr
             
-            visited.add(curr)
-            curr= curr.next 
-        return None
+        #     visited.add(curr)
+        #     curr= curr.next 
+        # return None
 
 
 
