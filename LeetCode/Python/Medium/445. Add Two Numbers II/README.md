@@ -8,8 +8,8 @@
 Linked List, Math, Stack
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 7 ms
+- **Memory:** 19.3 MB
 
 ---
 
