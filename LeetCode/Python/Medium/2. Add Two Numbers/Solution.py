@@ -14,9 +14,9 @@ class Solution:
             val2=l2.val if l2 else 0
 
             total = val1 + val2  +  carry 
-            carry = total // 10
+            carry = total // 10               # ten's place 
 
-            curr.next= ListNode(total%10)
+            curr.next= ListNode(total%10)     # once place 
             curr=curr.next
 
             if l1:
@@ -27,6 +27,8 @@ class Solution:
             
         return dummy.next
 
+# time complexity = O(n,m)
+# space complexity = O(n,m)
 
 
 
