@@ -61,7 +61,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 ### 📂 Linked List
 - [x] [Reverse Linked List](./Python/Easy/206. Reverse Linked List/)
 - [x] [Linked List Cycle](./Python/Easy/141. Linked List Cycle/)
-- [x] [Merge Two Sorted Lists](./Python/Easy/21. Merge Two Sorted Lists/)
+- [x] [Merge Two Sorted Lists](./Python/Easy/Merge Two Sorted Lists/)
 - [ ] Merge k Sorted Lists
 - [x] [Remove Nth Node From End of List](./Python/Medium/19. Remove Nth Node From End of List/)
 - [x] [Reorder List](./Python/Medium/143. Reorder List/)

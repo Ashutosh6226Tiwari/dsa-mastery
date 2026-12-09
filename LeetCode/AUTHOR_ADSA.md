@@ -11,7 +11,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 
 ### 📂 Module  1.1: Linked List Fundamentals &
 - [x] [Add Two Numbers](./Python/Medium/2. Add Two Numbers/)
-- [x] [Merge Two Sorted Lists](./Python/Easy/21. Merge Two Sorted Lists/)
+- [x] [Merge Two Sorted Lists](./Python/Easy/Merge Two Sorted Lists/)
 - [ ] Remove Linked List Elements
 - [x] [Reverse Linked List](./Python/Easy/206. Reverse Linked List/)
 - [ ] Delete Node in a Linked List

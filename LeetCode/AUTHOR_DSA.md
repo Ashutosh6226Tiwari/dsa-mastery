@@ -283,7 +283,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Delete the Middle Node of a Linked List](./Python/Medium/2216. Delete the Middle Node of a Linked List/)
 - [x] [Remove Duplicates from Sorted List](./Python/Easy/Remove Duplicates from Sorted List/)
 - [ ] Remove Linked List Elements
-- [x] [Merge Two Sorted Lists](./Python/Easy/21. Merge Two Sorted Lists/)
+- [x] [Merge Two Sorted Lists](./Python/Easy/Merge Two Sorted Lists/)
 - [x] [Rotate List](./Python/Medium/61. Rotate List/)
 - [x] [Add Two Numbers](./Python/Medium/2. Add Two Numbers/)
 - [ ] Convert Binary Number in a Linked List to Integer
