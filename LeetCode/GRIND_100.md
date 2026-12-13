@@ -43,7 +43,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 
 ### 📂 Linked List
 - [x] [Reverse Linked List](./Python/Easy/206. Reverse Linked List/)
-- [x] [Palindrome Linked List](./Python/Easy/Palindrome Linked List/)
+- [x] [Palindrome Linked List](./Python/Easy/234. Palindrome Linked List/)
 - [x] [Linked List Cycle](./Python/Easy/141. Linked List Cycle/)
 - [x] [Linked List Cycle II](./Python/Medium/142. Linked List Cycle II/)
 - [x] [Merge Two Sorted Lists](./Python/Easy/Merge Two Sorted Lists/)

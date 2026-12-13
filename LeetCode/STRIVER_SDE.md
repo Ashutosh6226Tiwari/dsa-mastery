@@ -42,7 +42,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [x] [Intersection of Two Linked Lists](./Python/Easy/160. Intersection of Two Linked Lists/)
 - [x] [Linked List Cycle](./Python/Easy/141. Linked List Cycle/)
 - [x] [Reverse Nodes in k-Group](./Python/Hard/25. Reverse Nodes in k-Group/)
-- [x] [Palindrome Linked List](./Python/Easy/Palindrome Linked List/)
+- [x] [Palindrome Linked List](./Python/Easy/234. Palindrome Linked List/)
 - [ ] LRU Cache
 - [ ] LFU Cache
 

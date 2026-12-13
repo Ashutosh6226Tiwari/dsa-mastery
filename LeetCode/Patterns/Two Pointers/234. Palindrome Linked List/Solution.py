@@ -5,54 +5,45 @@
 #         self.next = next
 class Solution:
     def isPalindrome(self, head: ListNode | None) -> bool:
-        #base case 0 or 1 node
+
+    # for edge case 0 and 1
         if not head or not head.next :
             return True 
-
-        #for finding mid 
-        slow = fast = head 
+    # for finding mid by slow and fast pointer 
+        slow = fast = head
         while fast.next and fast.next.next :
-            slow= slow.next
-            fast=fast.next.next 
-
-        #for reversing 
-        prev=None 
-        curr=slow.next
+            slow = slow.next 
+            fast = fast.next.next 
+    # for reverse second half 
+        prev = None 
+        curr = slow.next 
         while curr :
-            tem = curr.next
-            curr.next= prev
-            prev = curr
-            curr= tem
-        
-        #comparing first and second half 
-
-        first_half = head
-        second_half= prev       #head of reverse ll
-        is_pal= True 
-
-        while is_pal and second_half :
-            if first_half.val != second_half.val :
-                is_pal = False
-
-            first_half =  first_half.next
-            second_half = second_half.next  
-
-        # restore the original (not required)
-        prev=None
-        curr=prev
-        while curr:
-            tem = curr.next
-            curr.next = prev
-            prev = curr
-            curr = tem
-
-        slow.next= prev
-
-        return is_pal              
+            tem = curr.next 
+            curr.next = prev 
+            prev = curr 
+            curr = tem 
+    # now compare the reverse part 
+        first_Half = head 
+        second_half = prev 
+        is_palindrome = True 
+        while is_palindrome and second_half :
+            if first_Half.val != second_half.val :
+                is_palindrome = False 
+            first_Half = first_Half.next 
+            second_half = second_half.next
+        return is_palindrome 
 
 
 
 
 
 
-        
+
+
+
+
+
+
+
+
+
