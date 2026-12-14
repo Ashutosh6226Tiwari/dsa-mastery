@@ -20,5 +20,3 @@ class Solution:
 # for the remaining element form either list 
         curr.next= list1  if list1 is not None else list2 
         return dummy.next
-
-
