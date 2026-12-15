@@ -1,0 +1,35 @@
+class Solution:
+    def searchRange(self, nums: list[int], target: int) -> list[int]:
+        left  = self.binarysearch(nums , target , True )
+        right = self.binarysearch (nums , target , False )
+        return [left , right ]
+
+
+    def binarysearch ( self , nums ,target , leftbias ):
+        left, right =  0 , len (nums)-1
+        i = -1
+
+        while left <= right :
+            mid = (left + right )//2
+
+            if target > nums[mid]:
+                left= mid+1
+            elif target < nums[mid]:
+                right = mid-1
+            
+            else :
+                i = mid
+                if leftbias :
+                    right = mid -1
+                else :
+                    left = mid + 1
+        return i  
+
+
+
+
+
+
+
+
+
