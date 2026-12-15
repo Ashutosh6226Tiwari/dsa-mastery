@@ -1,6 +1,6 @@
 # 📝 Find First and Last Position of Element in Sorted Array (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/?__cf_chl_rt_tk=Ct_30OogxgJAMsWujMsTqd0klhxNVEQ2ll2QFhgWZXYFrefc6646i7N17QfSPuk5zkJ4oD6NLJXCB1FnEpxZZfBwUTgveeko8SJ1QgwdUnFYIETmizUfZN9e9iY3lfaZJOM5VbMy4QLw7oFArPzJUREFiRwa24T_Lg)
+🔗 [Problem Link](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
