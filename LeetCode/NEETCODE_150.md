@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 23 / 150 (15.3%)
+- **Completed:** 24 / 150 (16.0%)
 
 ---
 
@@ -46,7 +46,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 
 ### 📂 Binary Search
 - [x] [Binary Search](./Python/Easy/Binary Search/)
-- [ ] Search a 2D Matrix
+- [x] [Search a 2D Matrix](./Python/Medium/Search a 2D Matrix/)
 - [ ] Koko Eating Bananas
 - [ ] Find Minimum in Rotated Sorted Array
 - [ ] Search in Rotated Sorted Array
