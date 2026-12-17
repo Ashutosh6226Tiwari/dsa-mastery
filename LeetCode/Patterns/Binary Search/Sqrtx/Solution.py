@@ -6,7 +6,7 @@ class Solution:
         while l <= r :
             m = l + ((r - l) // 2)
 
-            if m**2 < x :
+            if m* < x :
                 l = m + 1
                 res = m 
                 
@@ -17,4 +17,7 @@ class Solution:
                 return m 
 
         return res 
+    
+# time complexity = O(log n)
+# spacw complexity = O(1)
         
