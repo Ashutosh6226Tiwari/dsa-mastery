@@ -6,11 +6,11 @@ class Solution:
         while l <= r :
             m = l + ((r - l) // 2)
 
-            if m**2 < x :
+            if m*m < x :
                 l = m + 1
                 res = m 
                 
-            elif m**2 > x:
+            elif m*m > x:
                 r = m -1
 
             else :
