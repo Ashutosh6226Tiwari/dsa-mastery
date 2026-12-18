@@ -16,8 +16,8 @@ class Solution:
 
         return res            
 
-
-
+# time complexity = O(log n )
+# space complexity =  O( 1 )
 
 
 
