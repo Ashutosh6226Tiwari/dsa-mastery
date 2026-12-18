@@ -1,0 +1,26 @@
+class Solution:
+    def arrangeCoins(self, n: int) -> int:
+        l , r = 0 , n 
+        res = 0 
+        
+        while l <=  r :
+            mid = ( l + r ) // 2
+            coin = mid*(mid + 1 ) // 2  
+
+            if coin > n :
+                r = mid -1
+            
+            else :
+                l = mid + 1  
+                res = max(mid , res )
+
+        return res            
+
+
+
+
+
+
+
+
+        

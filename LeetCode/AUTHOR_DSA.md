@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 49 / 238 (20.6%)
+- **Completed:** 50 / 238 (21.0%)
 
 ---
 
@@ -51,7 +51,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Fibonacci Number
 - [ ] N-th Tribonacci Number
 - [ ] Clumsy Factorial
-- [ ] Arranging Coins
+- [x] [Arranging Coins](./Python/Easy/Arranging Coins/)
 
 ### 📂 MODULE  2.8: GREEDY, SIMULATION & OPTIMI
 - [ ] Broken Calculator
