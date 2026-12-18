@@ -1,11 +1,11 @@
 # 📝 Arranging Coins (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/arranging-coins)
+🔗 [Problem Link](https://leetcode.com/problems/arranging-coins/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
-Math, Binary Search
+No tags found
 
 ### 🚀 Performance
 - **Runtime:** N/A
