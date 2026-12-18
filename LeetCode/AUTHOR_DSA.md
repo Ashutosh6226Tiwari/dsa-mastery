@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 48 / 238 (20.2%)
+- **Completed:** 49 / 238 (20.6%)
 
 ---
 
@@ -108,7 +108,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Search Insert Position](./Python/Easy/35. Search Insert Position/)
 - [ ] Search in Rotated Sorted Array
 - [x] [Find First and Last Position of Element in Sorted Array](./Python/Medium/Find First and Last Position of Element in Sorted Array/)
-- [ ] Find Peak Element
+- [x] [Find Peak Element](./Python/Medium/Find Peak Element/)
 - [ ] Maximum Gap
 
 ### 📂 MODULE  3.7: SUBARRAY & PREFIX INTUITION
