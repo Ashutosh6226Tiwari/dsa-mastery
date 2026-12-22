@@ -17,7 +17,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Maximum Subarray](./Python/Medium/53. Maximum Subarray/)
 - [ ] Maximum Product Subarray
 - [ ] Find Minimum in Rotated Sorted Array
-- [x] [Search in Rotated Sorted Array](./Python/Medium/33. Search in Rotated Sorted Array/)
+- [x] [Search in Rotated Sorted Array](./Python/Medium/Search in Rotated Sorted Array/)
 - [x] [3Sum](./Python/Medium/15. 3Sum/)
 - [x] [Container With Most Water](./Python/Medium/11. Container With Most Water/)
 
