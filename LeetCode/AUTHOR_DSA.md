@@ -106,7 +106,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 MODULE  3.6: SEARCHING WITHOUT FORMAL BI
 - [x] [Search Insert Position](./Python/Easy/35. Search Insert Position/)
-- [x] [Search in Rotated Sorted Array](./Python/Medium/Search in Rotated Sorted Array/)
+- [x] [Search in Rotated Sorted Array](./Python/Medium/33. Search in Rotated Sorted Array/)
 - [x] [Find First and Last Position of Element in Sorted Array](./Python/Medium/Find First and Last Position of Element in Sorted Array/)
 - [x] [Find Peak Element](./Python/Medium/Find Peak Element/)
 - [ ] Maximum Gap
