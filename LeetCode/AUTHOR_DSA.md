@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 50 / 238 (21.0%)
+- **Completed:** 51 / 238 (21.4%)
 
 ---
 
@@ -106,7 +106,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 MODULE  3.6: SEARCHING WITHOUT FORMAL BI
 - [x] [Search Insert Position](./Python/Easy/35. Search Insert Position/)
-- [ ] Search in Rotated Sorted Array
+- [x] [Search in Rotated Sorted Array](./Python/Medium/Search in Rotated Sorted Array/)
 - [x] [Find First and Last Position of Element in Sorted Array](./Python/Medium/Find First and Last Position of Element in Sorted Array/)
 - [x] [Find Peak Element](./Python/Medium/Find Peak Element/)
 - [ ] Maximum Gap

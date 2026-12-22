@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 23 / 100 (23.0%)
+- **Completed:** 24 / 100 (24.0%)
 
 ---
 
@@ -80,7 +80,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [ ] Generate Parentheses
 - [x] [Search a 2D Matrix](./Python/Medium/Search a 2D Matrix/)
 - [ ] Search a 2D Matrix II
-- [ ] Search in Rotated Sorted Array
+- [x] [Search in Rotated Sorted Array](./Python/Medium/Search in Rotated Sorted Array/)
 - [x] [Find First and Last Position of Element in Sorted Array](./Python/Medium/Find First and Last Position of Element in Sorted Array/)
 
 ### 📂 Graph & Trie
