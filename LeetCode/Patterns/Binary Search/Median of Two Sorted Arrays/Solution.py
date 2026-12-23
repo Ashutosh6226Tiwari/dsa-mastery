@@ -22,7 +22,7 @@ class Solution:
             if Aleft <= Bright and Bleft <= Aright :
 
             # odd
-                if total % 2 :
+                if total % 2 :                       # condition is true    total % 2==1 
                     return min (Aright , Bright)
             # even
                 return (max(Aleft , Bleft) + min(Aright , Bright)) / 2
