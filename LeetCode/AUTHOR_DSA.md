@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 52 / 238 (21.8%)
+- **Completed:** 53 / 238 (22.3%)
 
 ---
 
@@ -36,7 +36,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 MODULE  2.5: POWER, EXPONENT & LOGIC MAT
 - [ ] Nth Magical Number
-- [ ] Power of Two
+- [x] [Power of Two](./Python/Easy/Power of Two/)
 - [ ] Power of Three
 - [ ] Power of Four
 - [ ] Integer Break
