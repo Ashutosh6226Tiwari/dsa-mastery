@@ -15,3 +15,7 @@ class Solution:
                 r =  m - 1
 
         return nums[l]      
+
+# time complexity = O ( log n )
+# space compelxity = O ( 1 )
+
