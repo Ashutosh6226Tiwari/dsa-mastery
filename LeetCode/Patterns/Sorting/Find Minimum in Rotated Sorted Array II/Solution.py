@@ -12,7 +12,7 @@ class Solution:
                 r = m 
 
             else :
-                r =  m - 1
+                r =  r - 1
 
         return nums[l]      
 
