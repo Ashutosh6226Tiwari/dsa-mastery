@@ -51,7 +51,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Find Minimum in Rotated Sorted Array](./Python/Medium/Find Minimum in Rotated Sorted Array/)
 - [x] [Search in Rotated Sorted Array](./Python/Medium/33. Search in Rotated Sorted Array/)
 - [ ] Time Based Key-Value Store
-- [x] [Median of Two Sorted Arrays](./Python/Hard/Median of Two Sorted Arrays/)
+- [x] [Median of Two Sorted Arrays](./Python/Hard/4. Median of Two Sorted Arrays/)
 
 ### 📂 Linked List
 - [x] [Reverse Linked List](./Python/Easy/206. Reverse Linked List/)
