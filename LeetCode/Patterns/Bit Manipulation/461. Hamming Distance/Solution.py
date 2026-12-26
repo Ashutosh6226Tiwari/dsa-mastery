@@ -12,5 +12,7 @@ class Solution:
         
         return count
 
+# time complexity = O(1)
+
 
         
