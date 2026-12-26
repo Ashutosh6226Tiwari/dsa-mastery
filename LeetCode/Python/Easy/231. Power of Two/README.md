@@ -9,7 +9,7 @@ Math, Bit Manipulation, Recursion
 
 ### 🚀 Performance
 - **Runtime:** 1 ms
-- **Memory:** 19.1 MB
+- **Memory:** 19 MB
 
 ---
 

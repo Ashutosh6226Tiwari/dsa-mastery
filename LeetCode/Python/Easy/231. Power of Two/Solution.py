@@ -24,6 +24,8 @@ class Solution:
             -----------------------
             AND         ->  0 0 0 0   (== 0  -> True)    
 
+two ki power me hamesha ek bit hoti hai 
+
 """
 
         
