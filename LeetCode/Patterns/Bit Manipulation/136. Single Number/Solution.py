@@ -1,20 +1,17 @@
 class Solution:
     def singleNumber(self, nums: list[int]) -> int:
 
-# by XOR  (optimal)                                  tc = O(n) , sc = O(1)
+        unique_number = 0 
 
-        result =0
-        for num in nums :
-            result = result ^ num
-        return result 
+        for number in nums :
+            unique_number = unique_number ^ number 
+
+        return unique_number 
+
+# time complexity = O (n)
+# space complexity = O (1)
+
+# n & (n-1) - remove the right most one 
 
 
-# by hashmap                                  tc = O(n)  , sc = O(n)
-        # hashmap={}
-        # for num in nums :
-        #     hashmap[num]=hashmap.get(num , 0 )+1
-
-        # for num , count in hashmap.items():
-        #     if count==1:
-        #         return num
         
