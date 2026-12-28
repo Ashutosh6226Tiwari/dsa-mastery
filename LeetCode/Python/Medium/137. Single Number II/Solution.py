@@ -9,6 +9,8 @@ class Solution:
 
         return ones 
 
+# time complexity = O(n)
+# space complexity = O(1)
 
 
 
