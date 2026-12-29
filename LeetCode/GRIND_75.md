@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 19 / 75 (25.3%)
+- **Completed:** 20 / 75 (26.7%)
 
 ---
 
@@ -26,7 +26,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [ ] Number of 1 Bits
 - [ ] Counting Bits
 - [x] [Missing Number](./Python/Easy/268. Missing Number/)
-- [ ] Reverse Bits
+- [x] [Reverse Bits](./Python/Easy/Reverse Bits/)
 
 ### 📂 Dynamic Programming
 - [ ] Climbing Stairs

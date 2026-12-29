@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 27 / 150 (18.0%)
+- **Completed:** 28 / 150 (18.7%)
 
 ---
 
@@ -172,7 +172,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Single Number](./Python/Easy/136. Single Number/)
 - [ ] Number of 1 Bits
 - [ ] Counting Bits
-- [ ] Reverse Bits
+- [x] [Reverse Bits](./Python/Easy/Reverse Bits/)
 - [x] [Missing Number](./Python/Easy/268. Missing Number/)
 - [x] [Sum of Two Integers](./Python/Medium/371. Sum of Two Integers/)
 - [x] [Reverse Integer](./Python/Medium/7. Reverse Integer/)
