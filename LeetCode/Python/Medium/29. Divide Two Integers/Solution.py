@@ -3,13 +3,24 @@ class Solution:
         d = abs (dividend)
         div = abs (divisor)
         output = 0 
+        negative = (dividend < 0 and divisor >= 0) or (divisor < 0 and dividend >=0 )
 
         while d >=div :
-            d = d-div
-            output += 1
+            counter = 1
+            dec = div 
 
-        if (dividend <= 0 and divisor >= 0) or (divisor <= 0 and dividend >=0 ):
-            output = - output 
+            while d >= dec :
+                d -= dec
 
-        return output 
+                output += counter
+                counter += counter
+                dec += dec
+        
+        output = output if not negative else - output 
+
+        return min(max (-2**31 , output ) , 2**31-1)
+
+
+# time complexity = O(log n )
+# space complexity = O(1)
         
