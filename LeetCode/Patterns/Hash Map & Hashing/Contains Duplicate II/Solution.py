@@ -8,4 +8,6 @@ class Solution:
             seen[n] = i
 
         return False 
-        
+
+# time complexity = O(n)
+# space complexity = O(n)
