@@ -7,8 +7,10 @@ class Solution:
 
         return result 
 
-tieme
+# 1 << n == 2**n
+# formula for gray code = i ^ (i >> 1)   
+"""convert each integer into gray code value"""
 
-
+# time complexity = O(2^n)
 
         
