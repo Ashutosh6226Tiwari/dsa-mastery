@@ -1,6 +1,6 @@
 # 📝 Minimum Bit Flips to Convert Number (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/minimum-bit-flips-to-convert-number/)
+🔗 [Problem Link](https://leetcode.com/problems/minimum-bit-flips-to-convert-number)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 

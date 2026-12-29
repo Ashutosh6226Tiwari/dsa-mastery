@@ -3,7 +3,7 @@ class Solution:
         xor = start ^ goal 
         count = 0 
 
-        while xor !=   :
+        while xor :
             xor = xor & (xor - 1 )
             count = count + 1
 
