@@ -21,6 +21,6 @@ class Solution:
         return min(max (-2**31 , output ) , 2**31-1)
 
 
-# time complexity = O(log n )
+# time complexity = O(log² n)
 # space complexity = O(1)
         
